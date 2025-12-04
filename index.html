@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortega Airplanes - Motos DM</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0a0a0a;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff0000, #ff6600);
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 80px 20px;
+            font-size: 40px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #ff6600;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        h2 {
+            color: #ff3300;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .motos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #1b1b1b;
+            border-radius: 10px;
+            width: 280px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 80, 0, 0.5);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(255, 120, 0, 0.8);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Ortega Airplanes - Motos DM
+    </header>
+
+    <div class="welcome">
+        Welcome to the Ortega Airplanes
+    </div>
+
+    <div class="container">
+        <h2>Motos Tipo DM en Venta</h2>
+        <div class="motos">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x180/ff5500/ffffff?text=Moto+DM+1" alt="Moto DM 1">
+                <h3>DM Racer 250</h3>
+                <p>Moto deportiva ideal para velocidad y terreno mixto.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x180/ff3300/ffffff?text=Moto+DM+2" alt="Moto DM 2">
+                <h3>DM XR 300</h3>
+                <p>Potencia extrema para adrenalina pura.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x180/ff0000/ffffff?text=Moto+DM+3" alt="Moto DM 3">
+                <h3>DM Firebolt 400</h3>
+                <p>La más rápida de su categoría, diseño agresivo.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Ortega Airplanes - Solo motos tipo DM
+    </footer>
+
+</body>
+</html>
